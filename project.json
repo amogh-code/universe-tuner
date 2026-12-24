@@ -1,0 +1,57 @@
+{
+  "title": "Universe Tuner",
+  "words": "Tuned universes",
+  "line": "Turn gravity and seven other numbers of nature, and see if stars still form.",
+  "section": "space",
+  "wow": 3,
+  "play": "play.html",
+  "what": [
+    "A radio that picks up other universes.",
+    "Each dial is a number nature runs on, such as how hard gravity pulls or how heavy an electron is. Turn one and it works out if stars would form, how hot they'd be and how long they'd last.",
+    "When they don't, it tells you what went wrong."
+  ],
+  "pictures": [
+    { "src": "shots/cloud.jpg", "say": "A cloud of gas falls in and lights up." },
+    { "src": "shots/cosmos.jpg", "say": "Matter pulling itself into a web." },
+    { "src": "shots/star.jpg", "say": "Gravity 30 times stronger. Bluer, smaller, shorter." },
+    { "src": "shots/black-hole.jpg", "say": "Too lumpy a start, and it all falls in." },
+    { "src": "shots/map.jpg", "say": "Two dials at once. The lit part has stars." },
+    { "src": "shots/puzzle.jpg", "say": "Nine puzzles, each with a way out." }
+  ],
+  "use": [
+    "Drag the gravity dial.",
+    "Press Watch for a tour of about a minute.",
+    "Try the puzzles, or open the map and touch any spot to go to that universe. The share button copies a link to the one you're in."
+  ],
+  "built": [
+    "Every turn of a dial asks four questions. Is any hydrogen left after the Big Bang? Does matter clump? Can the clumps cool? Does a ball of gas get hot enough to burn?",
+    "For the last one it shrinks a ball of gas until burning pays for the light it loses, or until crowded electrons hold it up. That takes about two thousandths of a second, so whole dials and maps can be coloured in while you play.",
+    "The web and the cloud are gravity simulations with up to two million particles, running on your own graphics chip. They are there to be seen. The yes or no comes from the four questions."
+  ],
+  "stack": [
+    { "name": "Plain JavaScript", "why": "all the star and Big Bang maths, with no build step" },
+    { "name": "WebGL2", "why": "moves up to two million particles by gravity and draws them" },
+    { "name": "Web Workers", "why": "light up the dials and the map without freezing the page" },
+    { "name": "Web Audio", "why": "the hiss between stations" }
+  ],
+  "research": [
+    { "text": "Stars can exist across a wide range of gravity, electric and nuclear strengths", "source": "Fred Adams, 2008", "url": "https://arxiv.org/abs/0807.3697" },
+    { "text": "A review of how finely tuned our universe is, and where it isn't", "source": "Fred Adams, 2019", "url": "https://arxiv.org/abs/1902.03928" },
+    { "text": "A stronger strong force doesn't make stars explode", "source": "Luke Barnes, 2015", "url": "https://arxiv.org/abs/1512.06090" },
+    { "text": "Stars still burn when deuterium falls apart", "source": "Adams and Grohs, 2016", "url": "https://arxiv.org/abs/1612.04741" },
+    { "text": "How much of the neutron's extra weight comes from the electric force", "source": "Borsanyi and others, 2015", "url": "https://arxiv.org/abs/1406.4088" },
+    { "text": "When galaxies form, and when dark energy stops them", "source": "Tegmark, Aguirre, Rees and Wilczek, 2006", "url": "https://arxiv.org/abs/astro-ph/0511774" }
+  ],
+  "limits": [
+    "Nobody has seen another universe, so the far ends can't be checked.",
+    "The edges are rough. Published limits for gravity run from about 200,000 to 10 million times ours.",
+    "Only one kind of thing changes at a time. The weights of the proton and the quarks stay as they are here.",
+    "How much of the map is lit is not the chance of getting stars. Nobody knows how likely each universe is.",
+    "It hasn't been tried on many phones yet. On a slow one it uses fewer particles."
+  ],
+  "know": [
+    "Stars don't need our universe. They turn up in a huge range of others.",
+    "Make gravity a million times stronger and stars still shine, for about eight years.",
+    "The most delicate dial is the electron. Two and a half times heavier, and there are no atoms."
+  ]
+}

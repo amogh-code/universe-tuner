@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Universe Tuner</title>
+<meta name="description" content="Turn gravity, dark energy and six other dials of the universe, and see if stars still form.">
+<meta name="author" content="Amogh Sai Krishnan">
+<meta name="theme-color" content="#1fa39b">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/radio-canada.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="https://amogh-code.github.io/signature.js" data-ink="dark" defer></script>
+</head>
+<body>
+<main class="radio" id="radio">
+  <section class="window" id="window" data-view="cosmos">
+    <canvas id="sky"></canvas>
+    <canvas id="map" hidden></canvas>
+    <svg id="rings" aria-hidden="true"></svg>
+    <div class="cross" id="cross" hidden></div>
+    <h1 id="invite">Turn up gravity.</h1>
+    <div class="verdict" aria-live="polite"><b id="yes"></b><span id="why"></span></div>
+    <ol class="chain" id="chain" aria-label="What a universe needs for stars">
+      <li data-say="Atoms"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6" class="f"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/></svg></li>
+      <li data-say="Clumps"><svg viewBox="0 0 24 24"><circle cx="8.500" cy="9" r="4.500" class="f"/><circle cx="16" cy="14.500" r="3.200" class="f"/><circle cx="8" cy="18" r="1.800" class="f"/><circle cx="18" cy="6.500" r="1.500" class="f"/></svg></li>
+      <li data-say="Cools"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.300 7l17.400 10M20.700 7L3.300 17M9.500 3.500L12 6l2.500-2.500M9.500 20.500L12 18l2.500 2.500"/></svg></li>
+      <li data-say="Lights"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.600" class="f"/><path d="M12 1.500v3M12 19.500v3M1.500 12h3M19.500 12h3M4.600 4.600l2.100 2.100M17.300 17.300l2.100 2.100M4.600 19.400l2.100-2.100M17.300 6.700l2.100-2.100"/></svg></li>
+    </ol>
+    <dl class="life" id="life"></dl>
+    <div class="clock" id="clock"></div>
+    <aside class="card" id="card" hidden><p id="say"></p><div><i id="dots"></i><button id="next" data-touch hidden>Next</button><button id="quit" aria-label="Leave the puzzles">Leave</button></div></aside>
+    <div class="axes" id="axes" hidden><label>Across <select id="ax"></select></label><label>Up <select id="ay"></select></label><output id="share-lit"></output></div>
+  </section>
+  <nav class="views" id="views" aria-label="What the window shows">
+    <button data-view="cosmos">Cosmos</button><button data-view="cloud">Cloud</button><button data-view="star">Star</button><button data-view="map">Map</button>
+  </nav>
+  <section class="glass" id="glass" aria-label="Dials"><div class="names" id="names"></div><div class="tape" id="tape"><div class="now"><output id="tval"></output></div><canvas></canvas><i class="needle"></i></div><div class="bands" id="bands"></div></section>
+  <div class="knob" id="knob" title="Fine tuning"><i></i><span>Fine tuning</span></div>
+  <div class="keys">
+    <button id="demo" class="key big" data-touch>Watch</button><button id="play" class="key" data-touch>Puzzles</button><button id="dice" class="key" data-touch aria-label="Random universe"><span>Random</span><svg viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="3.500"/><circle cx="8.500" cy="8.500" r="1.500" class="f"/><circle cx="15.500" cy="8.500" r="1.500" class="f"/><circle cx="12" cy="12" r="1.500" class="f"/><circle cx="8.500" cy="15.500" r="1.500" class="f"/><circle cx="15.500" cy="15.500" r="1.500" class="f"/></svg></button><button id="ours" class="key" data-touch>Ours</button><button id="noise" class="key" data-touch aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h4l5 4v-13l-5 4zM16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></svg></button><button id="send" class="key" data-touch aria-label="Share this universe"><svg viewBox="0 0 24 24"><path d="M12 15V3M7.500 7.500L12 3l4.500 4.500M5 12v8h14v-8"/></svg></button>
+  </div>
+</main>
+<section class="after">
+  <now-you-know>
+    <p>Stars don’t need our universe. They turn up in a huge range of others.</p>
+    <p>Make gravity a million times stronger and stars still shine, for about eight years.</p>
+    <p>The most delicate dial is the electron. Two and a half times heavier, and there are no atoms.</p>
+  </now-you-know>
+  <div class="notes">
+    <details><summary>How it decides</summary><p>It asks four things in order. Is any hydrogen left after the Big Bang? Does matter clump before space pulls it apart? Can the clumps cool and fall in? Does a ball of that gas get hot enough to burn? If any answer is no, there are no stars.</p><p>The star part shrinks a ball of gas step by step until burning pays for the light it loses, or until crowded electrons stop it. Set to our own numbers it gives real stars from a tenth of the Sun to a hundred Suns.</p><p>Everything you don’t turn stays as it is here, including the weights of the proton and the quarks.</p></details>
+    <details><summary>What’s live in the window</summary><p>The cosmos and the cloud are real gravity simulations, with up to two million particles, worked out on your own device while you watch. They are for seeing. The yes or no comes from the four questions above.</p></details>
+    <details><summary>What it can’t do</summary><p>The edges are rough. Published limits for gravity run from about 200,000 to 10 million times ours for stars burning hydrogen. Ours also lets stars burn helium, which goes further, so treat anything past a million as a best guess.</p><p>Nobody knows exactly what a weaker strong force does to every atom. We follow the published studies, which find stars survive.</p><p>The share of the map that is lit is not the chance of getting stars. Nobody knows how likely each universe is.</p></details>
+    <details><summary>Where the physics comes from</summary><ul>
+      <li><a href="https://arxiv.org/abs/0807.3697">Adams 2008, stars in other universes</a></li><li><a href="https://arxiv.org/abs/1902.03928">Adams 2019, how fine-tuned is our universe?</a></li><li><a href="https://arxiv.org/abs/1512.06090">Barnes 2015, a stronger strong force doesn’t kill stars</a></li><li><a href="https://arxiv.org/abs/1612.04741">Adams and Grohs 2016, stars without deuterium</a></li><li><a href="https://arxiv.org/abs/1406.4088">Borsanyi and others 2015, why the neutron is heavier</a></li><li><a href="https://arxiv.org/abs/astro-ph/0511774">Tegmark, Aguirre, Rees and Wilczek 2006, galaxies in other universes</a></li></ul></details>
+  </div>
+</section>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
